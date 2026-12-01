@@ -950,7 +950,11 @@ footer {
   font-size: 16px;
   line-height: 24px;
   margin-bottom: 12px;
+   overflow: hidden;
+   max-width: 100%;
 }
+
+
 
 .collection-info__details {
   display: flex;

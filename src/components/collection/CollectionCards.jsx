@@ -53,7 +53,7 @@ export default function CollectionCards({
                 {collection?.map((item) => (
                   <div className="newcollection-column" key={item.collectionId}>
                     <Link
-                      to={`/collection/${item?.collectionId}`}
+                      to={`/collection/${item?.id}`}
                       className="collection"
                     >
                       <img
