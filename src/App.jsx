@@ -16,7 +16,7 @@ function App() {
         <Route path="/collections" element={<CollectionsPage />} />
         <Route path="/collection/:collectionId" element={<CollectionPage />} />
         <Route path="/item/:id" element={<ItemPage />} />
-        <Route path="/user/:id" element={<UserPage />} />
+        <Route path="/user" element={<UserPage />} />
       </Routes>
       <Footer />
     </Router>
