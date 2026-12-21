@@ -22,8 +22,7 @@ export default function ItemPage() {
     async function fetchItemData() {
       const { data } = await axios.get(
         `https://remote-internship-api-production.up.railway.app/item/${id}`,
-      )
-    console.log(data)
+      );
       setItemData(data.data);
       setLoading(false);
     }
@@ -122,7 +121,7 @@ export default function ItemPage() {
                   <span className="item-page__owner">
                     Owned by{" "}
                     <Link
-                      to={`/user/${itemData.ownerId}`}
+                      to={"/user"}
                       className="light-blue item-page__owner__link"
                     >
                       {itemData.owner}
