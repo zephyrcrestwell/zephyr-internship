@@ -22,7 +22,7 @@ export default function Trending() {
   return (
     <section id="trending">
       <div className="container">
-        <div className="row trending__row">
+        <div data-aos="fade-up" data-aos-offset="100" data-aos-once="true" className="row trending__row">
           <div className="trending__header">+
             <h2 className="trending__header__title">Trending NFTs</h2>
             <Link className="trending__header__button" to={"/collections"}>

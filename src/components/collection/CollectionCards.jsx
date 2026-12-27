@@ -15,7 +15,7 @@ export default function CollectionCards({
   return (
     <section id="new-collections">
       <div className="container">
-        <div className="row">
+        <div  data-aos="fade-up" data-aos-offset="100" data-aos-once="true" className="row">
           <h2 className="new-collections__title">{title}</h2>
 
           <div className="new-collections__body">
